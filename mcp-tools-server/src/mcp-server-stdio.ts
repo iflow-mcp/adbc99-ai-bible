@@ -9,15 +9,9 @@ import { addGetBibleVerses } from "./mcp-server-tools.js";
  * @param version - The version of the server.
  */
 const createServer = (name: string, version: string) => {
-    const capabilities = {
-        resources: {},
-        tools: {},
-    };
-
     return new McpServer({
         name,
         version,
-        capabilities,
     });
 };
 

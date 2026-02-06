@@ -13,14 +13,9 @@ const transports = {};
  * @param version - The version of the server.
  */
 const createServer = (name, version) => {
-    const capabilities = {
-        resources: {},
-        tools: {},
-    };
     return new McpServer({
         name,
         version,
-        capabilities,
     });
 };
 let transport = null;
